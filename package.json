@@ -1,0 +1,12 @@
+{
+  "name": "img-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "img": "./bin/cli.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0",
+    "commander": "^12.0.0"
+  }
+}
